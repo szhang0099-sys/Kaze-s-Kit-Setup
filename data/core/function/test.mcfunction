@@ -1,0 +1,1 @@
+execute as @n[type=item] run loot replace block 183 69 -230 container.0 loot {type:"minecraft:entity",pools:[{rolls:1,entries:[{type:"minecraft:slots",slot_source:{type:"minecraft:contents",slot_source:{type:"minecraft:slot_range",source:"this",slots:"container.0"},component:"minecraft:container"}}]}]} 
